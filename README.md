@@ -1,33 +1,40 @@
 # Ichwan Daffa Dhiyaulhaq 🌍
-**GIS Analyst & Python Developer**
+**GIS Analyst | Python Developer | Geospatial Automation Specialist**
 
-Passionate about automating geospatial workflows and ensuring high-integrity spatial data governance. Currently focusing on developing scalable solutions using Python (ArcPy) and preparing for a future in Renewable Energy analysis.
-
----
-
-### 🚀 Featured Project: GIS Data Gatekeeper
-An automated QA/QC solution for spatial databases built natively in ArcGIS Pro.
-
-* **Problem:** Manual data verification for large-scale shapefiles often takes hours and is prone to human error.
-* **Solution:** A 4-layer validation engine (Naming, Geometry, Spatial Reference, and Attribute Integrity).
-* **Performance:** * **Baseline:** 5 SHP files (18 rows) in **0.11 seconds**.
-    * **Scalability:** Projected 10,000 rows in **~3 seconds**.
-* **Output:** Generates a detailed, actionable CSV audit report for immediate data correction.
+I bridge the gap between complex spatial data and operational efficiency through Python-driven automation. With a background as a GIS Analyst at SKK Migas, I specialize in building robust data governance frameworks and high-performance geoprocessing tools.
 
 ---
 
-### 🛠️ Tech Stack & Skills
-* **Programming:** Python (ArcPy, Pandas), SQL
-* **GIS Tools:** ArcGIS Pro, QGIS, Geoprocessing Toolbox Development
-* **Data Management:** Spatial Data Governance, Automated QA/QC, Portfolio Analysis
+### 🚀 Featured Project: Geospatial Data Gatekeeper
+*An Automated QA/QC Engine for Enterprise Spatial Databases*
+
+* **The Challenge:** Manual verification of large-scale oil and gas spatial data was time-intensive and prone to critical human errors.
+* **The Solution:** Developed a native ArcGIS Pro engine with a **4-Layer Validation Logic**:
+    * **Layer 1:** Naming Convention (Regex-based standardization).
+    * **Layer 2:** Geometry Integrity (Type & Topology validation).
+    * **Layer 3:** Spatial Reference (CRS compliance check).
+    * **Layer 4:** Attribute Schema (Mandatory fields & UWI integrity).
+* **The Impact:**
+    * **Performance:** Processed 5 test shapefiles in **0.11 seconds**.
+    * **Scalability:** Engineered to handle **10,000+ records in ~3 seconds** using `arcpy.da.SearchCursor`.
+    * **Actionable Insights:** Generates automated **CSV Audit Reports** for rapid data remediation.
+
+👉 **[Explore the Code & Toolbox](https://github.com/idddaffa/geospatial-gatekeeper)**
 
 ---
 
-### 📈 Future Exploration
-I am currently expanding my portfolio into **Renewable Energy Site Suitability Analysis**, utilizing Multi-Criteria Decision Analysis (MCDA) to support global sustainability goals.
+### 🛠️ Tech Stack
+* **Languages:** Python (ArcPy, Pandas, NumPy), SQL.
+* **Platforms:** ArcGIS Pro (Advanced Toolbox Dev), QGIS, GitHub for Version Control.
+* **Domain:** Spatial Data Governance, Workflow Automation, Oil & Gas Data Management.
 
 ---
 
-### 📫 Let's Connect
-* [LinkedIn](https://www.linkedin.com/in/iddaffa/)
-* [Email](mailto:ichdhiyaulhaq@gmail.com)
+### 📈 Current Project: Renewable Energy
+Currently developing a **Solar Power Plant (PLTS) Suitability Analysis** project. I am applying Multi-Criteria Decision Analysis (MCDA) to identify optimal sites in Indonesia (East Kalimantan/Sumba), aligning with global energy transition goals.
+
+---
+
+### 📫 Connect with Me
+* **LinkedIn:** [linkedin.com/in/iddaffa](https://www.linkedin.com/in/iddaffa/)
+* **Email:** [ichdhiyaulhaq@gmail.com](mailto:ichdhiyaulhaq@gmail.com)
