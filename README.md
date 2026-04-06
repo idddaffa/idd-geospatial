@@ -23,6 +23,20 @@ I bridge the gap between complex spatial data and operational efficiency through
 
 ---
 
+### 🗺️ Featured Project: Area Automation Tool
+*High-Precision Coordinate to Working Area (Polygon) Generator*
+
+* **The Challenge:** Converting raw tabular coordinates into complex, topologically correct operational areas (polygons with donut holes) manually was tedious and prone to snapping errors or datum shifts.
+* **The Solution:** Built a custom ArcPy tool featuring **Smart Topology Parsing**:
+    * **Auto-Donut Polygons:** Automatically detects `INNER` boundaries and clips them from `OUTER` parent areas without manual editing.
+    * **Micro-Precision:** Overrides default ArcGIS geoprocessing tolerances to maintain coordinate accuracy up to 12 decimal places (0.000000001 degrees).
+    * **Automated Attribute Mapping:** Seamlessly extracts tabular data and injects it directly into the generated Feature Class Attribute Tables.
+* **The Impact:** Eliminated manual digitizing workflows, guaranteeing 100% topological accuracy and preventing unintended geometry shifting for complex working areas.
+
+👉 **[Explore the Code & Toolbox](https://github.com/idddaffa/area-automation)**
+
+---
+
 ### 🛠️ Tech Stack
 * **Languages:** Python (ArcPy, Pandas, NumPy), SQL.
 * **Platforms:** ArcGIS Pro (Advanced Toolbox Dev), QGIS, GitHub for Version Control.
